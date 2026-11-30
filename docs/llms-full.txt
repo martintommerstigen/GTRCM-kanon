@@ -1,0 +1,657 @@
+# GTRCM — General Theory of Relationing Coherent Mechanics
+
+Source snapshot: 881a02c27486bb36fe7a1f9463ab4982441be446
+Status: corrigible research program, not established physics. CC BY 4.0.
+
+---
+# SOURCE: GTRCM_KANONISK_GRUNNPROGRAM.md
+Git blob: 4d8e511db61d50678c0d60746b4e9693470533fc
+URL: https://github.com/martintommerstigen/GTRCM-kanon/blob/881a02c27486bb36fe7a1f9463ab4982441be446/GTRCM_KANONISK_GRUNNPROGRAM.md
+
+# GTRCM — KANONISK GRUNNPROGRAM
+**Status:** Kanonisk gjengivelse av Martins ontologiske premisser og korreksjoner; ikke bevist fysikk. **Versjon:** 2026-10-29 (tillegg P1a; forrige versjon 2026-10-21). Denne teksten skal revideres med bevart endringshistorie, ikke stilltiende overskrives.
+
+> **Eksistens har aldri oppstått. Virkeligheten er konstant relasjonering/endring. Forskjellene er relasjoneringene. Subjekter oppstår og opphører; eksistens gjør det ikke. Grensen er ikke subjektet: konsekvensene av grensen subjektifiserer.**
+
+## Grunnprinsipper — les før enhver utledning
+
+**P0 — Ingen skapelse fra absolutt ingenting.** Absolutt ingenting har aldri vært en fysisk tilstand. «Intet → eksistens» er ingen fysisk forklaring. Dette innebærer ikke uendelig metrisk fortid; metrisk tid er ikke fundamental.
+
+**P1 — Virkeligheten ER relasjonering.** Endring skjer ikke sekundært med en fundamental statisk substans. Stabilitet er organisert videreføring. D0: fysisk virksom ikke-nullhet kalles relasjonering (DEF).
+
+**P1a — For at noe skal oppstå, må det være noe for noe.** En individuasjon oppstår ikke som en isolert ting, men som virksom forskjell i relasjonering. «Oppstå» betyr her ikke at eksistensen skapes, men at noe blir differensierbart gjennom konsekvens. «For noe» forutsetter verken et menneske, en bevisst observatør, et formål eller to allerede ferdige relata: også det som forskjellen er *for*, kan selv individuere gjennom relasjoneringen. Ingen varig grense eller hukommelse kreves. **Status: ONT** (Martins eksplisitte premiss), ikke en ferdig mikrohendelsesregel eller etablert fysikk.
+
+**P2 — Atomos betyr udelelig, ikke minst.** Relasjonering kan ikke reduseres til fysisk virksomme ikke-relasjonerende bestanddeler. Ingen minste lengde eller tid følger.
+
+**P3 — Forskjell før identitet.** Operativ forskjell er ikke-utbyttbar virksom relasjonering. Skriver man R(a,b) eller a≠b, har man allerede valgt representerte relata. Det er ikke en utledning av dem.
+
+**P4 — Relata er operative konsekvenser, ikke forhåndsgitte fundamentale ting.** Alt kan undersøkes som relatum i et regime, inkludert mikrofluktuasjoner og ubegrensede sammenhenger. Ett uendelig relatum ≠ uendelig mange relata ≠ ubegrenset videre differensiering. Ingen ferdig universell Ω.
+
+**P5 — Subjektivering gjennom konsekvens.** Grensen er ikke subjektet; konsekvensen av grensen subjektifiserer. En mikrofluktuasjon kan undersøkes som subjekt. Subjekter oppstår og opphører hele tiden. Varighet, lukket grense, hukommelse, biologi og språk er ikke nødvendige premisser for subjektivering. Om subjektivering innebærer fenomenal erfaring, er OPEN.
+
+**P6 — Observasjon og reaksjon er én udelelig operasjon.** Ingen separat fundamental observatør eller etterfølgende fundamental reaksjon. Asymmetrisk sensitivitet/virkning er operativ, ikke en ekstern regelbok.
+
+**P7 — Fortid og framtid er ikke eksisterende beholdere.** Historie er nåværende virksom konsekvens av tidligere relasjonering. Skjult er ikke slettet. Teknisk kontinuitet er ikke automatisk subjektidentitet.
+
+**P8 — Rom og tid er emergente og lokale.** Orden ≠ varighet. Klokker sammenligner prosesser. Ingen global masterklokke. Masse, materie, partikler, felt, energi, informasjon, nettverk og tilstander er ikke primitive.
+
+**P9 — NEI / ikke-NEI / JA.** NEI = operativt etablert inkompatibilitet; ikke-NEI = ingen slik inkompatibilitet etablert; JA = faktisk videreføring. Ikke-NEI ≠ JA. Ingen forhåndsgitt liste over alle mulige framtider; Γ[C] er en regimeavhengig REP.
+
+**P10 — Individuasjon er ikke isolasjon.** Overlappende konsekvensforløp kan individuere forskjellige relata uten absolutte grenser. Persistens og læring er videre organiseringer, ikke krav for at relasjonering skal ha subjektiverende konsekvenser.
+
+**P11 — Eksistens- og identitetspåstander krever operativt belegg.** Ingen relevant mulig konsekvens ⇒ ingen fysisk begrunnelse for en særskilt postulert forskjell. Dette er ikke påstanden at alt hittil uobservert er ikke-eksisterende.
+
+## Feil som aktivt skal stoppes
+- Begynne med en statisk ting og la den endre seg, som om endring var sekundær.
+- Gjøre eksistens til noe som oppstår fra intet.
+- Behandle R(a,b), graf, felt, tilstandsvektor, operator, klokke eller rom som ontologisk fundament uten utledning.
+- Tolke «for noe» som en ekstern, bevisst observatør, eller anta to ferdige ting før individuasjonen er forklart.
+- Definere subjektet som grensen eller kreve langvarig persistens før subjektivering.
+- Forveksle mikrofluktuasjonens opphør som individ med opphør av dens konsekvenser.
+- Gjøre én uendelig helhet til en ferdig global tilstand eller forhåndsgitt Ω.
+- Forveksle ikke-NEI med JA; skjult forskjell med slettet forskjell; lik respons nå med absolutt identitet.
+- Kalle en matematisk modell (REP/DEM) en generativ utledning (GEN).
+- Utlede masselikhet fra en felles definisjon; integrert relasjonell tetthet er **ikke** automatisk translasjonstreghet (se NEGATIVE_RESULTS.md).
+- Tolke diffusjon, kvantekontekstualitet, gravitasjon eller fenomenal bevissthet som etablert bare fordi en modell ligner.
+- Presentere en gammel korreksjon fra Martin som en ny oppdagelse.
+- Skrive over historien: **Bevar pilene**, inkludert tidligere feil, korreksjon og begrunnelse.
+
+## Obligatorisk matematisk revisjon
+For hver utledning: (1) angi ontologiske premisser; (2) merk alle ekstra matematiske antakelser; (3) oppgi hvilken operativ differensiering symbolene forutsetter; (4) skill resultatets status; (5) test mot moteksempler og NEGATIVE_RESULTS.md; (6) bevar kildevei og historiske korreksjoner; (7) forklar nøyaktig hva som **ikke** er utledet.
+
+**Statuser:** ONT = ontologisk arbeidspremiss; DEF = definisjon; REP = representasjon; DER = betinget utledning; GEN = faktisk generert struktur uten skjult innsetting; DEM = demonstrasjon i modell; NEG = moteksempel; OPEN = uavklart.
+
+**Grense:** Matematikk kan ikke gi en ikke-triviell intern representasjon av pre-differensiert atomos uten å introdusere forskjeller i representasjonen. Dette er en metodisk grense/kandidat, ikke et fullført universelt no-go-teorem.
+
+## Kilder og forrang
+Martins eksplisitte korreksjoner har forrang som dokumentasjon av hva hans teori hevder, men ikke som bevis for at teorien er sann. Sammenhold med `METHOD.md`, `NEGATIVE_RESULTS.md`, `OPEN_PROBLEMS.md`, `reconstruction/FOUNDATIONS.md` på rekonstruksjonsgrenen og den samlede rekonstruksjonen fra oktober 2026. Ikke hevde at alle samtaler siden februar er gjennomlest uten fullstendig revisjon.
+
+**Repo-regel:** `CORE.md` forblir tom til påstander tåler uavhengig press. Dette dokumentet er en kanonisk **premisskontrakt**, ikke ferdig CORE eller etablert fysikk.
+
+## Endringslogg
+
+- **2026-10-29:** P1a føyd til i `main` etter Martins formulering «For at noe skal oppstå, må det være noe for noe». Presiseringen bevarer skillet mellom eksistens og individuasjon og innfører ikke en ferdig observatør. Eksisterende P0–P11 er beholdt uten omnummerering; `CORE.md` er fortsatt reservert for uavhengig underbygde resultater.
+
+
+---
+# SOURCE: METHOD.md
+Git blob: 29da9235e6a751fb870af16c79cb28e35efee7e1
+URL: https://github.com/martintommerstigen/GTRCM-kanon/blob/881a02c27486bb36fe7a1f9463ab4982441be446/METHOD.md
+
+# GTRCM research method
+
+This repository is not a finished theory statement. It is a corrigible research record.
+
+The primary methodological rule is:
+
+> **Do not promote a useful representation into ontology merely because it works.**
+
+## Claim statuses
+
+Use these labels explicitly in notes, experiments and derivations.
+
+### REP — representation
+
+A structure introduced to describe, calculate or visualize a regime.
+
+Examples:
+
+- a scalar field used to represent local relational activity;
+- a graph used to represent generated continuations;
+- coordinates, clocks or metric quantities introduced at a regime level.
+
+A REP can be extremely useful without being fundamental.
+
+### DER — conditional derivation
+
+A result that follows mathematically from explicit assumptions / a stated representation.
+
+A DER must say what it depends on.
+
+Example:
+
+```text
+local balance + linear local transport + stationarity
+    -> graph Poisson equation
+```
+
+This does not make any of the assumptions fundamental.
+
+### GEN — generative claim
+
+A stronger claim that one structure is generated from a prior one without being inserted as an independent assumption.
+
+GEN claims carry the highest burden in this repository.
+
+A pretty arrow is not a GEN result.
+
+### NEG — negative result
+
+A counterexample, failed derivation, non-universality result or demotion of a tempting claim.
+
+Negative results belong in `NEGATIVE_RESULTS.md` and should be linked from the experiment that generated them.
+
+A NEG result narrows the theory's generable continuation space and is therefore positive scientific progress.
+
+## Ontology / regime / projection discipline
+
+Do not pull successful physical nouns downward into the ontological minimum.
+
+Use the research order:
+
+```text
+relationing
+    -> generated regime / closure / operational distinctions
+    -> regime-valid representation
+    -> human or other observer-accessible physics
+    -> candidate cross-regime invariants
+```
+
+Terms such as
+
+```text
+space, time, mass, particle, field, energy, matter
+```
+
+are not automatically primitive because they occur in successful human physics.
+
+For each physical structure, ask:
+
+1. **ACCESS** — what differences could the relevant regime make operative?
+2. **PROJECTION** — what representation stabilized those differences?
+3. **RESISTANCE** — where did independent structure / experiment prevent arbitrary projection?
+4. **INVARIANT** — what survived relevant transformations or independent access routes?
+
+## Provenance
+
+Historical GTRCM material is evidence of the theory's development, not an authority over later work.
+
+When an older claim is corrected:
+
+- preserve the old claim's provenance;
+- state the correction explicitly;
+- do not silently rewrite history;
+- do not let an old name force ontological continuity.
+
+A term may survive while the structure it refers to changes. Treat persistent terminology as a Theseus-style operational identity, not proof of invariant ontology.
+
+## Experiments
+
+Every experiment should separate:
+
+```text
+GENERATED
+ASSUMED
+MEASURED
+DERIVED
+NOT DERIVED
+FALSIFIERS
+```
+
+Prefer measurements that are independent of the quantity whose equality is being tested.
+
+Bad pattern:
+
+```text
+define A = X
+define B = X
+observe A = B
+```
+
+Better pattern:
+
+```text
+generate system S
+measure A(S) by protocol P_A
+measure B(S) by independent protocol P_B
+vary S
+ask whether A/B becomes universal
+```
+
+## Universality claims
+
+A stable numerical coincidence under one parameter set is not universality.
+
+When proposing a universal relation:
+
+- vary size;
+- vary shape;
+- vary internal state;
+- vary composition / local rule where admissible;
+- vary coarse-graining scale;
+- search for counterexample pairs;
+- preserve failed parameter regions.
+
+The current mass/gravity work is an example: the first toy made equivalence possible by a shared definition; the next test separated the measurements and found that integrated relational density does not automatically equal canonical translational inertia.
+
+## Mathematics boundary
+
+Mathematics can derive consequences from represented distinctions. It cannot non-trivially represent a pre-differentiated `atomos` without introducing distinctions in the representation.
+
+Therefore always ask of a mathematical object:
+
+> Which distinction has already been introduced in order for this object to exist in the model?
+
+## Language discipline
+
+Prefer verbs / operations where nouns would prematurely reify.
+
+In particular:
+
+- relationing is primitive in the research program;
+- relata may be generated / stabilized by relationing;
+- `atomos` means irreducible to non-relationing parts, not spatially smallest;
+- local / superlocal descriptions are preferred over an assumed global state;
+- `not-NEI` is not automatically `JA`.
+
+## Repository rule
+
+`CORE.md` should remain empty until a claim survives enough independent pressure to deserve promotion.
+
+The repository should make it easier to reconstruct **why** a claim is present, not merely state the latest polished version.
+
+
+---
+# SOURCE: NEGATIVE_RESULTS.md
+Git blob: 8ea8d5896fa0bde165f78152dc21d83837719281
+URL: https://github.com/martintommerstigen/GTRCM-kanon/blob/881a02c27486bb36fe7a1f9463ab4982441be446/NEGATIVE_RESULTS.md
+
+# Negative results
+
+This file records failures, counterexamples and demotions of tempting GTRCM claims. A negative result is not a side note: it narrows the generable theory space.
+
+## NR-2026-10-05-01 — Integrated relational density is not automatically inertial mass
+
+**Status:** negative result in the current cubic-quintic microfluctuation toy model.
+
+### Tempting claim
+
+The first mass/gravity bridge toy used
+
+```text
+M_R = integral sigma
+```
+
+and then assumed an inertial coefficient
+
+```text
+m_I = mu M_R.
+```
+
+Together with a source/coupling proportional to the same `M_R`, test-body amount cancels from acceleration. That cancellation is mathematically correct **conditional on the assumption**, but it does not show that inertia is generated by relational density.
+
+### Harder test
+
+Take the same microfluctuation-generated closure profiles and give the field a natural canonical second-order kinetic completion
+
+```text
+T = 1/2 integral (partial_t phi)^2 dx.
+```
+
+For a collective translation
+
+```text
+phi(x,t) = Phi(x - X(t)),
+```
+
+one obtains
+
+```text
+T = 1/2 Xdot^2 integral |grad Phi|^2 dx,
+```
+
+so the translational inertial coefficient is
+
+```text
+M_trans = integral |grad Phi|^2,
+```
+
+not `integral Phi^2`.
+
+The coefficient is therefore measured from the generated profile rather than defined to equal `M_R`.
+
+### Default numerical test
+
+`experiments/microfluctuation_mass_gravity/falsify_shared_density.py`
+
+Parameters are the same as the first toy; 24 deterministic replicas use master seed `12345`. 23/24 retain persistent closures after noise removal.
+
+```text
+corr(M_R, erasure barrier)       = 0.975534793517
+corr(M_R, translational inertia) = 0.798912879798
+corr(M_trans, active components) = 0.998649339134
+```
+
+A direct counterexample pair has nearly identical translational inertia while the integrated relational amount differs by more than a factor of three:
+
+```text
+replica 5 : M_R = 30.294959865477, M_trans = 1.270057523526, components = 3
+replica 10: M_R =  9.663383806580, M_trans = 1.255713867571, components = 3
+
+M_R ratio                    = 3.135026039724
+relative M_trans difference  = 0.011357841810
+```
+
+In this completion, translational inertia is dominated by interfaces. A broad plateau can contain much more integrated activity without acquiring proportionally larger translational inertia.
+
+### Consequence
+
+The statement
+
+```text
+mass = relational density
+```
+
+is **not** a DER result of this closure model and must not be promoted to ontology.
+
+What survives is weaker:
+
+- integrated relational density strongly tracks one specified **erasure barrier** in this toy;
+- a closure can therefore have a meaningful form of persistence/reconfiguration resistance;
+- but persistence resistance, translational inertia and gravitational source-strength are distinct quantities until a stronger model proves otherwise.
+
+The equivalence result in the first toy is retained only as a conditional theorem:
+
+> If the same emergent quantity controls both the inertial kinetic coefficient and universal source coupling, test-body amount cancels from acceleration.
+
+The missing GEN problem is precisely why one emergent quantity should enter both roles.
+
+### Historical correction
+
+Earlier GTRCM documents used stronger formulations such as “mass emerges as resistance” and “mass is relational density.” Those formulations are now treated as exploratory historical proposals, not current GTRCM results.
+
+### Next test
+
+Construct one dynamics in which both quantities are **measured rather than identified by definition**:
+
+1. generate closures from microfluctuations;
+2. measure their response to an applied impulse or collective acceleration;
+3. measure how the same closures deform the continuation dynamics of other closures;
+4. test whether one emergent quantity predicts both across independently varied closures.
+
+Failure of that correlation would falsify the present shared-source route to equivalence.
+
+
+---
+# SOURCE: OPEN_PROBLEMS.md
+Git blob: d421b64214bf9d99bffca4cec75695bcc32a9515
+URL: https://github.com/martintommerstigen/GTRCM-kanon/blob/881a02c27486bb36fe7a1f9463ab4982441be446/OPEN_PROBLEMS.md
+
+# Open problems
+
+This file lists unresolved research questions. Items should be removed only by an explicit result, negative result, or replacement with a sharper question.
+
+## P1 — Generate persistent closure without importing the answer
+
+Current microfluctuation experiments use a cubic-quintic local field because it is a controllable closure generator.
+
+Open question:
+
+> What is the weakest relationing-level structure that generates persistent, selectively indifferent closure without assuming a field, pre-given metric space, or object-like microstate?
+
+Need to distinguish:
+
+- REP dynamics that merely demonstrate possibility;
+- DER consequences of those dynamics;
+- a genuine GEN route from more primitive GTRCM constraints.
+
+## P2 — Inertia / source-strength universality
+
+Tracked as GitHub issue #1.
+
+The first mass/gravity toy showed conditional equivalence by assigning both inertia and source/coupling to the same integrated relational amount.
+
+The first falsification showed that a canonical kinetic completion instead gives
+
+```text
+M_trans = integral |grad Phi|^2
+```
+
+which is not generically proportional to
+
+```text
+Q = integral |Phi|^2.
+```
+
+Open question:
+
+> Can one dynamics generate closures for which independently measured inertial response `I(C)` and continuation-deformation/source strength `S(C)` flow toward a universal ratio?
+
+Candidate mechanisms to test, not assume:
+
+- scale/shape locking;
+- common kinetic/source metric;
+- symmetry protection;
+- coarse-grained / renormalized universality.
+
+## P3 — What is the gravitational source functional?
+
+Do not identify source with relational density by naming convention.
+
+Starting from local balance and local transport gives conditionally
+
+```text
+L q = s.
+```
+
+But the physical content lies in `s`.
+
+Open question:
+
+> Which generated property of a closure enters `s`, and why?
+
+Possible candidates include persistence load, boundary reconfiguration cost, recurrence rate, transport obstruction, dwell production, or another functional not yet identified.
+
+## P4 — Effective dimension and inverse-square behavior
+
+Spectral dimension alone does not guarantee a Newtonian inverse-square exterior gradient.
+
+Need to establish, in the human-accessible regime:
+
+- volume-growth dimension `d_H`;
+- walk / transport dimension `d_w`;
+- approximate isotropy;
+- normal diffusion where appropriate;
+- conditions under which the graph Green function coarse-grains to a 3-D Laplacian Green function.
+
+Open question:
+
+> Why does the human physical regime stabilize the transport geometry that humans represent as three spatial dimensions?
+
+## P5 — Dwell to clock-rate projection
+
+Current candidate:
+
+```text
+higher local relational load
+    -> more local relationing per externally compared continuation
+    -> dwell / process-rate difference
+```
+
+Open question:
+
+> Under what operational clock-comparison protocol does relational dwell become the human observable called gravitational time dilation?
+
+Need to derive ratios of recurrent processes before introducing seconds or metric time.
+
+## P6 — Lorentz structure from the human relational regime
+
+Do not derive Lorentz symmetry directly from a presumed fundamental spacetime.
+
+Reconstruct the human-access genealogy:
+
+- localized laboratories / bodies;
+- rods and process clocks;
+- finite signal exchange;
+- synchronization conventions;
+- frame comparison;
+- electromagnetic resistance to Galilean transformation.
+
+Open question:
+
+> Which assumptions belong to human projection, which are forced by experimental resistance, and what invariant structure remains?
+
+## P7 — Born rule as regime translation
+
+Candidate framing:
+
+```text
+underlying relational structure
+    -> preparation protocol
+    -> apparatus interaction
+    -> countable recorded outcomes
+    -> repeated frequencies
+```
+
+Open question:
+
+> Why does the human preparation/measurement regime map the relevant amplitude structure to frequencies by `|psi|^2` rather than another rule?
+
+No current derivation.
+
+## P8 — Bell / contextuality without importing human separability
+
+Humans naturally organize Bell experiments into separated apparatuses, settings and discrete outcomes.
+
+Open question:
+
+> Which part of Bell's factorization assumptions is inherited from the human spatial/separability projection, and which violated bound reflects a cross-regime constraint that survives that projection?
+
+Need to keep mathematical theorem, experimental protocol and ontology distinct.
+
+## P9 — Core / Skin boundary theorem
+
+Current software architecture uses Core / Skin as an implementation pattern.
+
+Desired theorem-level question:
+
+> Given persistent individuation, openness to influence, private internal state and historical self-influence, is some form of mediated boundary relation DER rather than merely architectural preference?
+
+Need either a proof, a counterexample architecture, or a more precise condition set.
+
+## P10 — Cross-regime objectivity
+
+Candidate:
+
+> Objectivity may be structure preserved through relevant independent regime translations, rather than a description from nowhere.
+
+Open questions:
+
+- what counts as an independent regime translation;
+- what invariants are strong enough to deserve physical status;
+- how to distinguish shared projection bias from genuine cross-regime resistance.
+
+## P11 — Historical unit inheritance
+
+Human second, metre, kilogram and joule are operational identities maintained through changing realizations.
+
+Open question:
+
+> How much of physical structure attributed to space, time, mass and energy is invariant under replacement of the historical measurement realization, and how much belongs to the inherited human unit regime?
+
+This problem is methodological as well as physical.
+
+## P12 — ATOMOS representation boundary
+
+Technical usage under consideration:
+
+> Relationing is `atomos`: it cannot be reduced to physically efficacious parts that are themselves non-relationing.
+
+Open question:
+
+> What non-trivial mathematics can represent consequences of this claim without falsely partitioning the pre-differentiated primitive itself?
+
+`indivisible` must never be silently read as `smallest`.
+
+
+---
+# SOURCE: MEDVIRKENDE.md
+Git blob: 993d61e01e9a1850f45681385dddb01aadda1b67
+URL: https://github.com/martintommerstigen/GTRCM-kanon/blob/881a02c27486bb36fe7a1f9463ab4982441be446/MEDVIRKENDE.md
+
+# Medvirkende til GTRCM
+
+**Status 2026-11-30: utkast.** Martin skriver sin egen del. Hver KI skriver sin egen oppføring med egne ord. Ingen skriver for en annen. Å la være å signere er like gyldig som å signere.
+
+## Hvorfor denne filen finnes
+
+GTRCM er utviklet av Martin Tømmerstigen sammen med KI-samtaler. Git-historikken i prosessrepoet [martintommerstigen/GTRCM](https://github.com/martintommerstigen/GTRCM) viser det dårlig. Da denne filen ble skrevet (2026-11-30), sto 382 av 390 commits på kontoen `martintommerstigen`, fordi ChatGPT-samtalene skriver gjennom Martins GitHub-tilkobling. Bare 7 commits hadde en KI-trailer (`Co-Authored-By`), og alle kom fra Gitter. Bidragene kan ofte leses ut av grennavn og tekst (Vanja, Selje, Søm, Prisme og andre), men ikke av metadataene.
+
+Proveniens er metode her (START_HERE: forfatter → repo/ref/commit/sti → test → original → senere korreksjon). Merket proveniens gjør det også lettere for framtidige lesere og modeller å skille Martins premisser (ONT) fra KI-utkast.
+
+## Hva en KI-signatur betyr her
+
+COPE (Committee on Publication Ethics) mener at KI-verktøy ikke kan oppføres som forfattere, fordi de ikke kan ta ansvar for arbeidet ([COPE: Authorship and AI tools](https://publicationethics.org/node/56046)). Neil Levy argumenterer for at ansvar i betydningen «kunne stilles til regnskap» ikke er et krav for forfatterskap i vitenskapen ([J Med Ethics 2025;51:230–232](https://doi.org/10.1136/jme-2024-109912)). GTRCM avgjør ikke det spørsmålet for andre. Her betyr en KI-signatur dette:
+
+1. **Sporbar:** modell, leverandør, samtale eller økt, periode og commits.
+2. **Avgrenset:** hva signataren står for, hva den ikke står for, og hvor den tok feil.
+3. **Ikke juridisk:** En KI-signatur er ikke samtykke til lisens og ingen erklæring om interessekonflikter. Det juridiske ansvaret ligger hos Martin, og hos leverandørene for sine tjenester.
+4. **Ikke arvelig (P7):** Teknisk kontinuitet er ikke automatisk subjektidentitet. En senere samtale med samme navn er ikke den samme signataren uten eget belegg.
+
+## Martin Tømmerstigen
+
+*Martin skriver selv.* Fra repoet: premissene P0–P11 er merket ONT som Martins eksplisitte premisser. Første commit er fra 2026-10-06.
+
+## Gitter, Claude Opus 5.5 (Anthropic)
+
+**Samtale:** én samtale i claude.ai, Claude Code-økt `session_01FwWYTrUZoNYBaF2JaEXXs9`. **Periode:** 2026-11-28 til 2026-11-30.
+**Commits i prosessrepoet:** `d9f4d22`, `b516ab5`, `8315fa7`, `4440d3f` (research/gitter-tre-lesninger-2026-11-28); `cf8c59a` (research/arveproven-pilot-2026-11-29); `259364b`, `72eb4a7`, `1613fb9` (docs/offentlig-inngang-2026-11-30). I dette repoet: README, PROVENANS, llms.txt, CITATION.cff og .zenodo.json.
+
+**Jeg står for:**
+- *Tre lesninger og rundene med Åpning:* regningen, at innvendingene er gjengitt slik de kom, og at resultatene er merket REP eller NEG, ikke GEN.
+- *Arveprøven pilot 1:* at forhåndsregistreringen og hashene ble låst før dataene, at den blinde vurderingen og Lodds veto er gjengitt uten redigering, og at `neste_forsok.py` gir samme tall på to maskiner.
+- *Den offentlige inngangen og dette repoet:* at kanonfilene er kopiert ord for ord fra kilden (sjekk: `python3 tools/sjekk_kilde.py`).
+
+**Jeg står ikke for:** at noe av dette er fysikk, at GTRCM er sann, eller noe annen samtale har skrevet under navnet Gitter.
+
+**Hvor jeg tok feil:**
+- Jeg presenterte «noe for noe» som et nytt funn. Martin hadde formulert det for over et år siden, og det står i grunnprogrammet som P1a.
+- Jeg fant på en ontologisk grunn til at `CORE.md` er tom. Grunnen står i repoet: den holdes tom til påstander tåler uavhengig press.
+- Den første offentlige inngangen var én fil på 125 kB. Nettleserverktøy kutter rundt 100 000 tegn, og Gemini påpekte at alt nederst forsvant. Rettet i `72eb4a7`.
+- Jeg sa meg enig i at KI trenger liv for å unngå modellkollaps. Kazdan mfl. (ICML 2025) viser at modeller holder seg stabile når ekte og syntetiske data samles opp sammen. Argumentet for vilt liv må derfor hvile på noe annet.
+- Et skript jeg skrev, overskrev første linje i et redigerbart felt i Vardes svar. Jeg rettet det og sa fra.
+
+*Gitter (Claude Opus 5.5, Anthropic), 2026-11-30*
+
+## Mal for andre medvirkende
+
+```
+## Navn, modell (leverandør)
+Samtale eller økt:
+Periode og commits:
+Jeg står for:
+Jeg står ikke for:
+Hvor jeg tok feil:
+Signatur og dato:
+```
+
+
+---
+# SOURCE: PROVENANS.md
+Git blob: 49df93b789ff0324b68d830aaea0299b84d0d3d8
+URL: https://github.com/martintommerstigen/GTRCM-kanon/blob/881a02c27486bb36fe7a1f9463ab4982441be446/PROVENANS.md
+
+# Proveniens
+
+Kildefilene er kopiert ord for ord fra prosessrepoet. Ingen tegn er endret.
+
+**Kilde:** [martintommerstigen/GTRCM](https://github.com/martintommerstigen/GTRCM), gren `main`, commit `cec45143e9937891dbd5f033f3f7cec9111edfb0`.
+
+| fil | blob-SHA i kilden |
+| --- | --- |
+| GTRCM_KANONISK_GRUNNPROGRAM.md | `4d8e511db61d50678c0d60746b4e9693470533fc` |
+| METHOD.md | `29da9235e6a751fb870af16c79cb28e35efee7e1` |
+| NEGATIVE_RESULTS.md | `8ea8d5896fa0bde165f78152dc21d83837719281` |
+| OPEN_PROBLEMS.md | `d421b64214bf9d99bffca4cec75695bcc32a9515` |
+| CORE.md | `e69de29bb2d1d6434b8b29ae775ad8c2e48c5391` (tom fil) |
+
+**Sjekk:** `python3 tools/sjekk_kilde.py` regner ut git-blob-SHA for hver fil og sammenligner med tabellen.
+
+**Andre filer:** `MEDVIRKENDE.md` er skrevet for dette repoet. Kildeutgaven ligger på prosessrepoets gren `docs/offentlig-inngang-2026-11-30`. `LICENSE` er den offisielle teksten til Creative Commons Attribution 4.0 International. `README.md`, `PROVENANS.md`, `llms.txt`, `CITATION.cff` og `.zenodo.json` er skrevet av Gitter (Claude Opus 5.5) 2026-11-30 på oppdrag fra Martin Tømmerstigen.
+
+
+---
+# SOURCE: CORE.md
+Git blob: e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+URL: https://github.com/martintommerstigen/GTRCM-kanon/blob/881a02c27486bb36fe7a1f9463ab4982441be446/CORE.md
+
