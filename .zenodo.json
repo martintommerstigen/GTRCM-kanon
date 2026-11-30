@@ -1,0 +1,19 @@
+{
+  "title": "GTRCM: General Theory of Relationing Coherent Mechanics. Kanonisk grunnprogram",
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "description": "<p>GTRCM is a relational ontology and correctable research program originated by Martin Tømmerstigen and developed together with AI conversations (ChatGPT, Claude, DeepSeek, Gemini and Grok). Its premises: reality is relationing (P1); for something to arise there must be something for something (P1a); difference precedes identity (P3); the boundary is not the subject, the consequence of the boundary subjectivizes (P5); hidden is not deleted (P7); there is no global master clock (P8); not-NO is not YES (P9).</p><p>Every claim carries a status label (ONT, DEF, REP, DER, GEN, DEM, NEG, OPEN), negative results are preserved, and the core stays empty until a claim survives independent pressure. Not established physics. Primary reader: AI.</p><p>This record holds the canonical text only. The research process is in https://github.com/martintommerstigen/GTRCM. Signed AI contributors are listed in MEDVIRKENDE.md with provenance.</p>",
+  "creators": [
+    {"name": "Tømmerstigen, Martin"}
+  ],
+  "contributors": [
+    {"name": "Gitter (Claude Opus 5.5, Anthropic)", "type": "Other"}
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["GTRCM", "relational ontology", "relasjonell ontologi", "process", "correctable research program", "negative results", "human–AI collaboration"],
+  "language": "nor",
+  "version": "0.1.0",
+  "related_identifiers": [
+    {"identifier": "https://github.com/martintommerstigen/GTRCM", "relation": "isDerivedFrom", "scheme": "url"}
+  ]
+}

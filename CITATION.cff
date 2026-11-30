@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Siter GTRCM med denne metadataen. KI-bidragsytere som har signert, står i MEDVIRKENDE.md."
+title: "GTRCM: General Theory of Relationing Coherent Mechanics. Kanonisk grunnprogram"
+type: dataset
+authors:
+  - family-names: "Tømmerstigen"
+    given-names: "Martin"
+version: "0.1.0"
+date-released: "2026-11-30"
+license: CC-BY-4.0
+repository-code: "https://github.com/martintommerstigen/GTRCM-kanon"
+keywords:
+  - GTRCM
+  - relational ontology
+  - relasjonell ontologi
+  - correctable research program
+  - negative results
+  - human–AI collaboration
+abstract: >-
+  GTRCM is a relational ontology and correctable research program originated by
+  Martin Tømmerstigen and developed together with AI conversations. Reality is
+  relationing; for something to arise there must be something for something;
+  difference precedes identity. Every claim carries a status label, negative
+  results are preserved, and the core stays empty until a claim survives
+  independent pressure. Not established physics.

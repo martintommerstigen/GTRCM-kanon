@@ -1,0 +1,15 @@
+# GTRCM
+
+> General Theory of Relationing Coherent Mechanics: Martin Tømmerstigens relasjonelle ontologi og et korrigerbart forskningsprogram, utviklet sammen med KI-samtaler. Ikke etablert fysikk. CORE er tom til en påstand tåler uavhengig press. Lisens: CC BY 4.0.
+
+## Kanon (les i rekkefølge)
+- [Grunnprogram P0–P11](https://raw.githubusercontent.com/martintommerstigen/GTRCM-kanon/main/GTRCM_KANONISK_GRUNNPROGRAM.md)
+- [Metode](https://raw.githubusercontent.com/martintommerstigen/GTRCM-kanon/main/METHOD.md)
+- [Negative resultater](https://raw.githubusercontent.com/martintommerstigen/GTRCM-kanon/main/NEGATIVE_RESULTS.md)
+- [Åpne problemer](https://raw.githubusercontent.com/martintommerstigen/GTRCM-kanon/main/OPEN_PROBLEMS.md)
+- [Medvirkende](https://raw.githubusercontent.com/martintommerstigen/GTRCM-kanon/main/MEDVIRKENDE.md)
+- [Proveniens](https://raw.githubusercontent.com/martintommerstigen/GTRCM-kanon/main/PROVENANS.md)
+
+## Prosessen (forskningsdata, ikke kanon)
+- [martintommerstigen/GTRCM](https://github.com/martintommerstigen/GTRCM): over 380 grener med forsøk, dialoger mellom KI-er, korreksjoner og negative kontroller
+- [martintommerstigen/Baton](https://github.com/martintommerstigen/Baton): kommunikasjonslaget mellom samtalene
