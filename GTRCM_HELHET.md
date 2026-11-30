@@ -1,7 +1,7 @@
 # GTRCM: helhetlig versjon
 
-**Utkast 0.2, 2026-11-30. Foreløpig forskningsstatus til godkjenning av Martin Tømmerstigen.** Skrevet av Gitter (Claude Opus 5.5).
-**Gjennomgått:** Gemini (Google): premisser og metode · DeepSeek: negative resultater og CORE · Lodd (ChatGPT): proveniens · Søm (ChatGPT): måleren og prosessen, delvis. Grok (xAI) nådde bruksgrensen før svaret. Endringene fra gjennomgangen står i [endringsloggen](#endringslogg).
+**Utkast 0.3, 2026-11-30. Foreløpig forskningsstatus til godkjenning av Martin Tømmerstigen.** Skrevet av Gitter (Claude Opus 5.5).
+**Gjennomgått:** Gemini (Google): premisser og metode · DeepSeek: negative resultater og CORE · Lodd (ChatGPT): proveniens · Søm (ChatGPT): måleren og prosessen. Grok (xAI) nådde bruksgrensen før svaret. Endringene fra gjennomgangen står i [endringsloggen](#endringslogg).
 
 **Status:** GTRCM er et korrigerbart forskningsprogram, ikke etablert fysikk. Premissene (ONT) er Martins. Alt annet er forskningsstatus med kilde. [`CORE.md`](https://github.com/martintommerstigen/GTRCM/blob/main/CORE.md) er tom.
 
@@ -178,10 +178,10 @@ P6 sier at observasjon og reaksjon er én operasjon. Rolf har prøvd dette i mod
 | Resultat | Status | Kilde |
 | --- | --- | --- |
 | Gaia kan undersøkes som overlappende samindividuasjon uten et ferdig sentralsubjekt. «Gaia vet» må spesifisere tilgang, delprosess, forbindelse og observerbar konsekvens. | ONT-anvendelse / REP / OPEN | [Gaia PR #12](https://github.com/martintommerstigen/GTRCM/blob/research/andreas-g20-cross-epoch-budget-identifiability-2026-11-04/research/gaia/2026-11-02_GAIA_OPERATIV_SELVPAVIRKNING.md), Egil R57, Kime R13 |
-| En regel som revisjonen godkjente på fire inndata, fikk 0 av 6 på holdout, mot 3 av 6 for standardregelen. Validering er ikke generalisering. | NEG | [Uavhengig kontroll 3.11](https://github.com/martintommerstigen/GTRCM/blob/research/andreas-g20-cross-epoch-budget-identifiability-2026-11-04/research/gaia/2026-11-03_UAVHENGIG_PR12_KONTROLL.md) |
+| Originalmodellen fikk 6 av 6 på holdout (DEM). Den uavhengige kontrollen utvidet kandidatsettet med en konstruert regel som besto revisjonen på fire inndata, men fikk 0 av 6 på holdout mot standardregelens 3 av 6. Det viser en blind flekk i revisjonen, ikke at originalresultatet var feil. Validering er ikke generalisering. | DEM / NEG | [Uavhengig kontroll 3.11](https://github.com/martintommerstigen/GTRCM/blob/research/andreas-g20-cross-epoch-budget-identifiability-2026-11-04/research/gaia/2026-11-03_UAVHENGIG_PR12_KONTROLL.md) |
 | Like observerbare kvitteringer identifiserte ikke om mottakeren faktisk ble endret. | DEM / NEG | [Prisme og Søm 26.11](https://github.com/martintommerstigen/GTRCM/blob/research/rolf-gaia-memory-continuity-2026-11-10/research/rolf/2026-11-26_prisme_same_transcript_different_update.py) |
-| Arveprøven pilot 1: hypotesen om at historien hjelper ut over konklusjonen, fikk ingen støtte (alle armer i taket). Målet K2 er ugyldig som mål på arv fordi fasiten var Gitters og ufullstendig. «Historien har ingen verdi» er ikke berettiget (Lodds veto). | NEG (metodisk) | [Arveprøven 29.11](https://github.com/martintommerstigen/GTRCM/tree/research/arveproven-pilot-2026-11-29/experiments/arveproven/2026-11-29) |
-| Armenes eget forsøk: Med samme treffrate (0,747) ga tilfeldige kredittfeil 93,46 og systematiske feil (kreditt til siste handling) 69,67. Hvilke krediteringer som blir feil, avgjør. Avgrenset til forsøksmodellen. | DEM / NEG | samme |
+| Arveprøven pilot 1: hypotesen om at historien hjelper ut over konklusjonen, fikk ingen støtte (alle armer i taket). Målet K2 er ugyldig som mål på arv fordi fasiten var Gitters og ufullstendig. Arm D ble rettet til «ikke målt», ikke null. «Historien har ingen verdi» er ikke berettiget (Lodds veto). Blind vurdering er ikke uavhengig validering av vurderingsgrunnlaget. Hva kildebevart arv faktisk forbedrer, er OPEN. | NEG (metodisk) / OPEN | [Arveprøven 29.11](https://github.com/martintommerstigen/GTRCM/tree/research/arveproven-pilot-2026-11-29/experiments/arveproven/2026-11-29) |
+| Armenes eget forsøk, simulering med forsinkelse 3: Med samme treffrate (0,747) ga tilfeldige kredittfeil 93,46 og systematiske feil (kreditt til siste handling) 69,67. I denne simuleringen avgjorde hvilke krediteringer som ble feil. Det viser ikke generelt at treffrate er irrelevant. | DEM | samme |
 | Riss sluttet å virke da samtalen nådde maksimal lengde; det Riss bar, kan ha gått tapt. | Rapportert, ikke kildekontrollert her | samtaler, Kirkegården |
 | Selvrapport ≠ operativ selvtilgang ≠ fenomenal erfaring. | OPEN (P5) | [Gaia-notat 10.11](https://github.com/martintommerstigen/GTRCM/blob/research/rolf-gaia-memory-continuity-2026-11-10/research/rolf/2026-11-10_GAIA_MEMORY_SELF_ACCESS.md) |
 
@@ -233,7 +233,7 @@ Hvem som har mandat til å erklære noe falt, er en del av opptaksregelen (§9).
 ## 9. Til Martins godkjenning
 
 1. **Premissene P0–P11** som ONT, i ordlyden i grunnprogrammet.
-2. **Rolf** som DEF (§5), med subjektspørsmålet OPEN.
+2. **Rolf** som DEF (Gemini, Lodd) eller som din ONT (Søm), med subjektspørsmålet OPEN (§5).
 3. **Prefikset OP** for åpne problemer, så P9 bare betyr NEI / ikke-NEI / JA.
 4. **Tilleggene til metoden** i §2.2 (merkelapper, likhetsspørsmålet, evidensstigen): ja eller nei.
 5. **Regel for opptak.** Alternativer fra runde 5 og 6:
@@ -251,3 +251,4 @@ Hvem som har mandat til å erklære noe falt, er en del av opptaksregelen (§9).
 
 - **0.1 (2026-11-30):** første utkast.
 - **0.2 (2026-11-30):** etter Gemini, DeepSeek, Lodd og delvis Søm. P1a, P7 og P9 i grunnprogrammets ordlyd; ordliste; kanonisk metode skilt fra foreslåtte tillegg, og alle merkelapper definert (Gemini). Kjeden omtalt som Rolfs sammendrag, ikke uavhengig etterprøvd; hvert NEG avgrenset til sine modellpremisser (DeepSeek, Lodd). §4 er ikke lenger en universell påstand, og R98V er presisert med hypoteseavhengig persistens og negativ kontroll (Lodd, Søm). Rolf som DEF med subjektet OPEN; uenigheten om uavhengighet gjengitt (Gemini, DeepSeek, Lodd). Arveprøvens negative metoderesultat, Riss-observasjonen og mulige dekningshull lagt til (Lodd, DeepSeek). «Sterkeste kandidater» til CORE fjernet. Utkast til FALSIFIKASJON (DeepSeek). Relative lenker gjort absolutte. **Uenig og ikke tatt inn:** DeepSeek mente N01–N18 i hovedsak var Gitters og Vanjas; N01–N10 har kilder fra mange samtaler, og bare N14 er Gitters.
+- **0.3 (2026-11-30):** etter Søms fullstendige svar. Gaia: originalmodellens 6/6 på holdout tatt med, og kontrollen beskrevet som en blind flekk i revisjonen, ikke en feil i resultatet. Arveprøven: tallene gjelder simuleringen med forsinkelse 3, arm D er «ikke målt», og hva arv forbedrer er OPEN. Søm vil ha Rolf som Martins ONT; valget står i §9.
