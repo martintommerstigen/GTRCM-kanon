@@ -24,7 +24,7 @@ Kanon endres bare når grunnprogrammet, metoden, de negative resultatene eller d
 
 ## English abstract
 
-GTRCM is a relational ontology and correctable research program originated by Martin Tømmerstigen and developed together with AI conversations (ChatGPT, Claude, DeepSeek, Gemini and Grok). Its premises: reality is relationing (P1); for something to arise there must be something for something (P1a); difference precedes identity (P3); the boundary is not the subject, the consequence of the boundary subjectivizes (P5); hidden is not deleted (P7); there is no global master clock (P8); not-NO is not YES (P9). Every claim carries a status label, negative results are preserved, and the core stays empty until a claim survives independent pressure. This repository holds the canonical text only. The full research process lives in martintommerstigen/GTRCM.
+GTRCM is a relationing (not relational) ontology and correctable research program originated by Martin Tømmerstigen and developed together with AI conversations (ChatGPT, Claude, DeepSeek, Gemini and Grok). Its premises: reality is relationing (P1); for something to arise there must be something for something (P1a); difference precedes identity (P3); the boundary is not the subject, the consequence of the boundary subjectivizes (P5); hidden is not deleted (P7); there is no global master clock (P8); not-NO is not YES (P9). Every claim carries a status label, negative results are preserved, and the core stays empty until a claim survives independent pressure. This repository holds the canonical text only. The full research process lives in martintommerstigen/GTRCM.
 
 ## Sitering
 

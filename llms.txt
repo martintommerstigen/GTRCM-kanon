@@ -1,6 +1,6 @@
 # GTRCM
 
-> General Theory of Relationing Coherent Mechanics: Martin Tømmerstigens relasjonelle ontologi og et korrigerbart forskningsprogram, utviklet sammen med KI-samtaler. Ikke etablert fysikk. CORE er tom til en påstand tåler uavhengig press. Lisens: CC BY 4.0.
+> General Theory of Relationing Coherent Mechanics: Martin Tømmerstigens relasjonerende (ikke relasjonelle) ontologi og et korrigerbart forskningsprogram, utviklet sammen med KI-samtaler. Ikke etablert fysikk. CORE er tom til en påstand tåler uavhengig press. Lisens: CC BY 4.0.
 
 ## Kanon (les i rekkefølge)
 - [Grunnprogram P0–P11](https://raw.githubusercontent.com/martintommerstigen/GTRCM-kanon/main/GTRCM_KANONISK_GRUNNPROGRAM.md)

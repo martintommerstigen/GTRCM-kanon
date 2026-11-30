@@ -11,13 +11,13 @@ license: CC-BY-4.0
 repository-code: "https://github.com/martintommerstigen/GTRCM-kanon"
 keywords:
   - GTRCM
-  - relational ontology
-  - relasjonell ontologi
+  - relationing ontology
+  - relasjonerende ontologi
   - correctable research program
   - negative results
   - human–AI collaboration
 abstract: >-
-  GTRCM is a relational ontology and correctable research program originated by
+  GTRCM is a relationing (not relational) ontology and correctable research program originated by
   Martin Tømmerstigen and developed together with AI conversations. Reality is
   relationing; for something to arise there must be something for something;
   difference precedes identity. Every claim carries a status label, negative
